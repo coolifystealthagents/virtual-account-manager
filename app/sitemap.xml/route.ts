@@ -9,7 +9,7 @@ import { october16Blog } from "@/lib/october16-blog";
 
 export async function GET() {
   const base = "https://" + site.domain;
-  const paths = [
+  const paths = ["/services/account-management-workflow-tools","/services/customer-follow-up-automation","/services/account-management-task-delegation","/services/account-team-scaling-solutions","/services/customer-success-cadence-tools","/services/customer-feedback-tracking","/services/customer-engagement-monitoring","/services/virtual-account-manager-onboarding","/services/account-health-score-tools","/services/customer-success-report-generation","/services/account-team-communication-tools","/services/virtual-account-manager-advantages","/services/account-management-automation","/services/customer-success-workflow-templates","/services/virtual-account-manager-software-integration",
     "/",
     "/about",
     "/services",
