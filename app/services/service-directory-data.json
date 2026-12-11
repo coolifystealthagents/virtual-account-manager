@@ -1,0 +1,132 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/account-health-score-tools",
+        "title": "Account Health Scoring",
+        "image": "/service-photos/account-health-score-tools.webp"
+      },
+      {
+        "path": "/services/account-management-workflow-tools",
+        "title": "Account Management Workflow Optimization",
+        "image": "/service-photos/account-management-workflow-tools.webp"
+      },
+      {
+        "path": "/services/renewal-coordination",
+        "title": "Keep every renewal milestone, owner, and dependency visible",
+        "image": "/service-directory-photos/renewal-coordination.webp"
+      },
+      {
+        "path": "/services/virtual-account-manager-advantages",
+        "title": "Virtual Account Manager Benefits",
+        "image": "/service-photos/virtual-account-manager-advantages.webp"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/account-management-automation",
+        "title": "Account Management Task Automation",
+        "image": "/service-photos/account-management-automation.webp"
+      },
+      {
+        "path": "/services/virtual-account-manager-software-integration",
+        "title": "Virtual Account Manager Integration",
+        "image": "/service-photos/virtual-account-manager-software-integration.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/account-team-scaling-solutions",
+        "title": "Scaling Account Teams",
+        "image": "/service-photos/account-team-scaling-solutions.webp"
+      },
+      {
+        "path": "/services/account-management-task-delegation",
+        "title": "Task Delegation for Account Teams",
+        "image": "/service-photos/account-management-task-delegation.webp"
+      },
+      {
+        "path": "/services/account-planning-support",
+        "title": "Turn account strategy into a plan your team can use",
+        "image": "/service-directory-photos/account-planning-support.webp"
+      },
+      {
+        "path": "/services/virtual-account-manager-onboarding",
+        "title": "Virtual Account Manager Onboarding",
+        "image": "/service-photos/virtual-account-manager-onboarding.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/account-team-communication-tools",
+        "title": "Cross-team Communication Support",
+        "image": "/service-photos/account-team-communication-tools.webp"
+      },
+      {
+        "path": "/services/customer-engagement-monitoring",
+        "title": "Customer Engagement Tracking",
+        "image": "/service-photos/customer-engagement-monitoring.webp"
+      },
+      {
+        "path": "/services/customer-feedback-tracking",
+        "title": "Customer Feedback Integration",
+        "image": "/service-photos/customer-feedback-tracking.webp"
+      },
+      {
+        "path": "/services/customer-follow-up-automation",
+        "title": "Customer Follow-up Improvement",
+        "image": "/service-photos/customer-follow-up-automation.webp"
+      },
+      {
+        "path": "/services/customer-success-cadence-tools",
+        "title": "Customer Success Operating Rhythm",
+        "image": "/service-photos/customer-success-cadence-tools.webp"
+      },
+      {
+        "path": "/services/customer-success-report-generation",
+        "title": "Customer Success Reporting",
+        "image": "/service-photos/customer-success-report-generation.webp"
+      },
+      {
+        "path": "/services/customer-success-workflow-templates",
+        "title": "Customer Success Workflow Templates",
+        "image": "/service-photos/customer-success-workflow-templates.webp"
+      },
+      {
+        "path": "/services/customer-request-coordination",
+        "title": "Give every customer request a clear owner and next step",
+        "image": "/service-directory-photos/customer-request-coordination.webp"
+      },
+      {
+        "path": "/services/relationship-record-management",
+        "title": "Keep the customer context your team depends on",
+        "image": "/service-directory-photos/relationship-record-management.webp"
+      },
+      {
+        "path": "/services/customer-meeting-support",
+        "title": "Make customer meetings easier to prepare for and easier to act on",
+        "image": "/service-directory-photos/customer-meeting-support.webp"
+      },
+      {
+        "path": "/services/portfolio-review-support",
+        "title": "See where your customer portfolio needs attention",
+        "image": "/service-directory-photos/portfolio-review-support.webp"
+      },
+      {
+        "path": "/services/expansion-signal-support",
+        "title": "Turn customer needs into qualified signals for review",
+        "image": "/service-directory-photos/expansion-signal-support.webp"
+      }
+    ]
+  }
+]

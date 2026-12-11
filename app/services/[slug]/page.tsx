@@ -1,3 +1,4 @@
+import './account-service-hero.css';
 import {notFound} from 'next/navigation';
 import Link from 'next/link';
 import {site} from '@/lib/site';
@@ -19,7 +20,7 @@ export default async function Service({params}:{params:Promise<{slug:string}>}){
   const faqSchema={'@context':'https://schema.org','@type':'FAQPage',mainEntity:service.faqs.map(faq=>({'@type':'Question',name:faq.question,acceptedAnswer:{'@type':'Answer',text:faq.answer}}))};
   return <>
     <section className="section"><div className="wrap">
-      <p className="eyebrow">{service.eyebrow}</p><h1>{service.title}</h1><p className="lede">{service.intro}</p>
+      <div className="account-service-hero"><div><p className="eyebrow">{service.eyebrow}</p><h1>{service.title}</h1><p className="lede">{service.intro}</p><Link href="/contact-us" className="cta">Discuss this service</Link></div><img src={'/service-directory-photos/'+slug+'.webp'} alt="" width="960" height="640" fetchPriority="high"/></div>
       <div className="workflow">{service.steps.map((step,index)=><div className="step" key={step.title}><b>{String(index+1).padStart(2,'0')}</b><h3>{step.title}</h3><p>{step.body}</p></div>)}</div>
     </div></section>
     <section className="section"><div className="wrap prose">

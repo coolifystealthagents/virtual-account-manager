@@ -1,0 +1,1 @@
+.account-service-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);align-items:center;margin-bottom:2.5rem}.account-service-hero img{width:100%;height:auto;aspect-ratio:1.5;object-fit:cover}@media(max-width:700px){.account-service-hero{grid-template-columns:1fr}}
