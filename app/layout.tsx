@@ -71,7 +71,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           data-domain="virtualaccountmanager.com"
           strategy="afterInteractive"
         />
-      </body>
+      <Reader17 /></body>
     </html>
   );
 }
+
+import Reader17 from "./Reader17";
