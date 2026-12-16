@@ -801,3 +801,7 @@ body {
 .article-card h2{font-size:1.5rem;line-height:1.22;letter-spacing:0}
 .article-card img{aspect-ratio:16/9;object-fit:cover;height:auto}
 .library-page .featured-article h2{font-size:1.5rem;line-height:1.22}
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root body main > section.home-cta-split > div.wrap.home-cta-split-inner > div > p.eyebrow{color:#0c0404!important}
