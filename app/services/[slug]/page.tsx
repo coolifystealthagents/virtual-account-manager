@@ -1,3 +1,4 @@
+import { ServiceCapabilityIcon } from "../../../components/ServiceCapabilityIcon";
 import './account-service-hero.css';
 import {notFound} from 'next/navigation';
 import Link from 'next/link';
@@ -25,7 +26,7 @@ export default async function Service({params}:{params:Promise<{slug:string}>}){
     </div></section>
     <section className="section"><div className="wrap prose">
       <h2>When this service helps</h2><p>{service.need}</p>
-      <h2>What your team receives</h2><ul>{service.deliverables.map(item=><li key={item}>{item}</li>)}</ul>
+      <h2>What your team receives</h2><ul>{service.deliverables.map(item=><li key={item} style={{display:"flex",alignItems:"flex-start",gap:10}}><ServiceCapabilityIcon item={item} area="scope"/><span>{item}</span></li>)}</ul>
       <h2>Clear professional boundaries</h2><p>{service.boundary}</p>
       <h2>Common questions</h2>{service.faqs.map(faq=><div key={faq.question}><h3>{faq.question}</h3><p>{faq.answer}</p></div>)}
       <Link id="cta-services-detail-consultation" className="cta" href="/contact-us">{service.cta}</Link>

@@ -86,7 +86,7 @@ export default function Home() {
     <section className="section home-services" id="services">
       <div className="wrap">
         <div className="section-heading"><div><p className="eyebrow">What you can delegate</p><h2>More consistency across every account.</h2></div><p>Get dependable support for the recurring work that keeps customer relationships informed, responsive, and ready for the next decision.</p></div>
-        <div className="grid service-grid">{site.services.slice(0,6).map((x,i)=><Link className="card service-card reveal" key={x[0]} href={'/services/'+slug(x[0])}><span className="service-icon"><Icon name={serviceIcons[i]} /></span><h3>{x[0]}</h3><p>{x[1]}</p><span className="card-link">Explore this service <span aria-hidden="true">→</span></span></Link>)}</div>
+        <div className="grid service-grid">{site.services.slice(0,6).map((x,i)=><Link className="card service-card reveal" key={x[0]} href={'/services/'+slug(x[0])}><span className="service-icon"><Icon name={serviceIcons[i]} home /></span><h3>{x[0]}</h3><p>{x[1]}</p><span className="card-link">Explore this service <span aria-hidden="true">→</span></span></Link>)}</div>
         <div className="section-action"><Link className="secondary-button" href="/services">View all services <span aria-hidden="true">→</span></Link></div>
       </div>
     </section>
@@ -98,7 +98,7 @@ export default function Home() {
     <section className="section outcomes-section">
       <div className="wrap outcomes-grid">
         <div className="outcomes-copy"><p className="eyebrow">Why teams choose support</p><h2>Protect the details that build trust.</h2><p>Customer relationships rarely break because of one big moment. They become harder to manage when context is scattered, requests sit unanswered, or the next action is unclear.</p><p>A virtual account manager brings a steady operating rhythm to the work between customer conversations.</p><Link className="text-link" href="/about">Learn about our approach <span aria-hidden="true">→</span></Link></div>
-        <div className="outcome-list">{outcomes.map(([title,copy,icon],i)=><article className="outcome-item reveal" key={title}><span className="outcome-number">0{i+1}</span><span className="service-icon"><Icon name={icon} /></span><div><h3>{title}</h3><p>{copy}</p></div></article>)}</div>
+        <div className="outcome-list">{outcomes.map(([title,copy,icon])=><article className="outcome-item reveal" key={title}><span className="service-icon"><Icon name={icon} home /></span><div><h3>{title}</h3><p>{copy}</p></div></article>)}</div>
       </div>
     </section>
 
@@ -117,11 +117,11 @@ export default function Home() {
   </>;
 }
 
-function Icon({name}:{name:string}) {
+function Icon({name,home=false}:{name:string;home?:boolean}) {
   const paths:Record<string,React.ReactNode> = {
     check:<path d="m5 12 4 4L19 6"/>, clock:<><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></>, shield:<><path d="M12 3 5 6v5c0 4.6 2.8 8.1 7 10 4.2-1.9 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></>, map:<><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></>, calendar:<><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01"/></>, chat:<><path d="M21 14a4 4 0 0 1-4 4H9l-6 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v7Z"/><path d="M8 9h8M8 13h5"/></>, users:<><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></>, inbox:<><path d="M4 4h16l2 10v6H2v-6L4 4Z"/><path d="M2 14h5l2 3h6l2-3h5"/></>, chart:<><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></>
   };
-  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name] || paths.check}</svg>;
+  return <svg data-home-service-icon={home ? "" : undefined} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name] || paths.check}</svg>;
 }
 
 function slug(s:string){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
