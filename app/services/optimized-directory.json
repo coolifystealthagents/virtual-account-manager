@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/account-health-score-tools",
+        "title": "Account Health Scoring",
+        "description": "Maintain account health metrics using approved definitions and source records.",
+        "image": "/service-overview/e3d5cb2063b9.webp"
+      },
+      {
+        "path": "/services/account-management-workflow-tools",
+        "title": "Account Management Workflow Optimization",
+        "description": "Document account workflows and track approved process changes.",
+        "image": "/service-overview/0a8ca22520f6.webp"
+      },
+      {
+        "path": "/services/renewal-coordination",
+        "title": "Keep every renewal milestone, owner, and dependency visible",
+        "description": "Coordinate renewal dates, approved materials and unresolved dependencies.",
+        "image": "/service-overview/637cbbb1fdcd.webp"
+      },
+      {
+        "path": "/services/virtual-account-manager-advantages",
+        "title": "Virtual Account Manager Benefits",
+        "description": "Compare account support needs and scope criteria for a defined role.",
+        "image": "/service-overview/e7de19e24ec3.webp"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/account-management-automation",
+        "title": "Account Management Task Automation",
+        "description": "Maintain approved automation records and flag workflow exceptions.",
+        "image": "/service-overview/ba5fe4719b92.webp"
+      },
+      {
+        "path": "/services/virtual-account-manager-software-integration",
+        "title": "Virtual Account Manager Integration",
+        "description": "Coordinate approved tool integration tasks and document unresolved issues.",
+        "image": "/service-overview/d316bd47b59e.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/account-team-scaling-solutions",
+        "title": "Scaling Account Teams",
+        "description": "Track account-team workload, coverage requirements and handoffs.",
+        "image": "/service-overview/41c58305486f.webp"
+      },
+      {
+        "path": "/services/account-management-task-delegation",
+        "title": "Task Delegation for Account Teams",
+        "description": "Organize repeatable account tasks and assigned ownership records.",
+        "image": "/service-overview/c6a62db1bc39.webp"
+      },
+      {
+        "path": "/services/account-planning-support",
+        "title": "Turn account strategy into a plan your team can use",
+        "description": "Maintain account plans, stakeholder maps and approved follow-up actions.",
+        "image": "/service-overview/f8add70a5092.webp"
+      },
+      {
+        "path": "/services/virtual-account-manager-onboarding",
+        "title": "Virtual Account Manager Onboarding",
+        "description": "Coordinate onboarding checklists, training schedules and access requests.",
+        "image": "/service-overview/af73562c7c37.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/account-team-communication-tools",
+        "title": "Cross-team Communication Support",
+        "description": "Maintain approved account communication channels and handoff procedures.",
+        "image": "/service-overview/545be0a52f20.webp"
+      },
+      {
+        "path": "/services/customer-engagement-monitoring",
+        "title": "Customer Engagement Tracking",
+        "description": "Compile agreed engagement metrics and document unresolved customer signals.",
+        "image": "/service-overview/dc6320ee64a9.webp"
+      },
+      {
+        "path": "/services/customer-feedback-tracking",
+        "title": "Customer Feedback Integration",
+        "description": "Collect approved customer feedback and organize recurring themes for review.",
+        "image": "/service-overview/7e27b4eea824.webp"
+      },
+      {
+        "path": "/services/customer-follow-up-automation",
+        "title": "Customer Follow-up Improvement",
+        "description": "Coordinate approved customer follow-up schedules and message records.",
+        "image": "/service-overview/fcef2bb5d882.webp"
+      },
+      {
+        "path": "/services/customer-success-cadence-tools",
+        "title": "Customer Success Operating Rhythm",
+        "description": "Maintain customer-success meeting cadences and outstanding action items.",
+        "image": "/service-overview/bef6bfe93e02.webp"
+      },
+      {
+        "path": "/services/customer-success-report-generation",
+        "title": "Customer Success Reporting",
+        "description": "Prepare customer-success reports using approved definitions and source records.",
+        "image": "/service-overview/8db2f365fb39.webp"
+      },
+      {
+        "path": "/services/customer-success-workflow-templates",
+        "title": "Customer Success Workflow Templates",
+        "description": "Document approved workflow templates and review checkpoints.",
+        "image": "/service-overview/245c5a85f3b6.webp"
+      },
+      {
+        "path": "/services/customer-request-coordination",
+        "title": "Give every customer request a clear owner and next step",
+        "description": "Coordinate customer requests and maintain status and owner visibility.",
+        "image": "/service-overview/ba5c4632028a.webp"
+      },
+      {
+        "path": "/services/relationship-record-management",
+        "title": "Keep the customer context your team depends on",
+        "description": "Maintain verified customer contacts, stakeholder roles and history records.",
+        "image": "/service-overview/2fff9d1aa427.webp"
+      },
+      {
+        "path": "/services/customer-meeting-support",
+        "title": "Make customer meetings easier to prepare for and easier to act on",
+        "description": "Prepare agendas, meeting notes and approved follow-up tasks.",
+        "image": "/service-overview/8a63d3c17d87.webp"
+      },
+      {
+        "path": "/services/portfolio-review-support",
+        "title": "See where your customer portfolio needs attention",
+        "description": "Compile portfolio status records for account leadership review.",
+        "image": "/service-overview/85616b0c7384.webp"
+      },
+      {
+        "path": "/services/expansion-signal-support",
+        "title": "Turn customer needs into qualified signals for review",
+        "description": "Document customer needs and route expansion signals using approved criteria.",
+        "image": "/service-overview/fa1581eb28a8.webp"
+      }
+    ]
+  }
+]

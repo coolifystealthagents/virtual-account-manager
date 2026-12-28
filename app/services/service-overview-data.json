@@ -1,0 +1,75 @@
+{
+  "heading": "Build stronger customer relationships.",
+  "intro": "Coordinate account planning, renewals, meeting records and customer follow-through so your account leaders have a clear view of next steps.",
+  "directory": "Virtual account management services",
+  "dirIntro": "Find the recurring work your team needs to assign within a clear scope.",
+  "scopeTitle": "Keep account responsibilities visible",
+  "scopeIntro": "Agree on the required records, expected output, permissions and decision owner before assigning the work.",
+  "scope": [
+    [
+      "Renewal coordination, customer requests and account records",
+      "Define routine tasks, required inputs and approved communication instructions."
+    ],
+    [
+      "Meeting preparation, portfolio reporting and workflow support",
+      "Maintain records, track handoffs and bring exceptions to the named reviewer."
+    ],
+    [
+      "Decisions and approvals",
+      "Customer commitments, renewal terms, pricing, expansion qualification and commercial decisions remain with authorized account owners."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the assignment",
+      "Start with a renewal or customer follow-up queue. Agree on volume, priorities and expected output."
+    ],
+    [
+      "Match relevant experience",
+      "Discuss the systems, skills and hours of coverage required for a realistic role."
+    ],
+    [
+      "Set up the handoff",
+      "Confirm approved CRM tools, account standards and escalation contacts. Agree on an initial representative assignment."
+    ],
+    [
+      "Review and refine",
+      "With your named owner, review renewal records, open requests and account handoffs before expanding the scope."
+    ]
+  ],
+  "faqIntro": "Clarify the assignment, access and review responsibilities before starting.",
+  "faq": [
+    [
+      "Can we start with a renewal or customer follow-up queue?",
+      "Yes. Agree on the expected output, recurring tasks and named reviewer before adding related responsibilities."
+    ],
+    [
+      "Can the assistant work in our existing systems?",
+      "Discuss approved CRM tools, account standards and escalation contacts during scoping. Your team controls permissions and training."
+    ],
+    [
+      "Who approves the completed work?",
+      "Customer commitments, renewal terms, pricing, expansion qualification and commercial decisions remain with authorized account owners."
+    ],
+    [
+      "What should we prepare for the first consultation?",
+      "Bring a redacted example, expected workload and review criteria. Discuss how to review renewal records, open requests and account handoffs."
+    ]
+  ],
+  "close": [
+    "Discuss the work you need to hand over.",
+    "Share the recurring tasks, systems, coverage requirements and review process. We can help define a useful starting assignment."
+  ],
+  "heroId": "",
+  "ctaId": "",
+  "directoryId": "",
+  "scopeCtaId": "",
+  "heroLabel": "Contact us",
+  "ctaLabel": "Book a Free Consultation",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Customer operations specialist reviewing an account plan",
+    "width": 1320,
+    "height": 990
+  }
+}
