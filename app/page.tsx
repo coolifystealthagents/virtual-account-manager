@@ -40,7 +40,7 @@ const reviews = [
 
 export default function Home() {
   const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faqs.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))};
-  return <>
+  return <><span hidden data-typography-page="home" />
     <section className="home-hero">
       <div className="hero-orb hero-orb-one" aria-hidden="true" />
       <div className="hero-orb hero-orb-two" aria-hidden="true" />
