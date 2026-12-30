@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/customer-retention-management-system.before.md",
+  "before_sha256": "1f331d32b66aa96baba2f24dff6d748928d3530ae4f87263a930eb0bcf9490a5",
+  "audit_path": "publishing/humanizer/customer-retention-management-system.audit.md",
+  "final_sha256": "969a4d1bbea7a18e5ad7078e3024278adee3321735f7a9681bd1ff4c7ad58101",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Improving Client Retention with CRM Software",
+    "Role of CRM in Client Retention",
+    "Features That Enhance Retention",
+    "Integrating CRM into Your Workflow",
+    "A six-step CRM rollout for a service firm",
+    "Tips for Maximizing CRM Effectiveness",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
