@@ -30,7 +30,7 @@ export default function TocSync() {
     const main = document.querySelector('main') || document.body;
     const article = main.querySelector('article') || main;
     const headingNodes = Array.from(article.querySelectorAll<HTMLElement>('h2[id], section[id] > h2'));
-    const headings = headingNodes.map((node) => ({ id: node.id || node.closest('section[id]')?.id || '', el: node })).filter((item) => item.id);
+    const headings = headingNodes.map((node) => ({ id: node.id || node.closest('section[id]')?.id || '', el: node })).filter((item) => item.id && !/^(?:sources|references|primary sources)$/i.test((item.el.textContent || '').trim()));
     if (!headings.length) return;
 
     const header = document.querySelector<HTMLElement>('.site-header, .header, body > header');
@@ -63,7 +63,8 @@ export default function TocSync() {
         desktopNav = nav;
       }
     }
-    if (desktopNav) {
+    const keepsOwnStickyRail = !!desktopNav && !!desktopNav.closest('.vam-article-sidebar');
+    if (desktopNav && !keepsOwnStickyRail) {
       desktopNav.classList.add('oct22-desktop-toc');
       desktopNav.style.position = 'sticky';
       desktopNav.style.top = `${top + 8}px`;

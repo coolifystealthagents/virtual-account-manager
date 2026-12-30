@@ -805,3 +805,69 @@ body {
 
 /* Contrast for editorial labels, controls and section headings */
 html:root body main > section.home-cta-split > div.wrap.home-cta-split-inner > div > p.eyebrow{color:#0c0404!important}
+
+/* December 19 long-form article template (owner-article-review-2026-12-01-v2). */
+.vam-article-page .wrap { width: min(1240px, calc(100% - 40px)); }
+main > .vam-article-page.section { padding-top: 40px; }
+.vam-article-hero { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px; align-items: start; margin-bottom: 34px; }
+.vam-hero-copy { min-width: 0; }
+.vam-breadcrumb { margin: 0 0 14px; font: 500 0.8rem/1.4 var(--tall); letter-spacing: 0.04em; }
+.vam-breadcrumb a { text-decoration: none; }
+.vam-article-hero h1 { font: 650 clamp(2.2rem, 4.4vw, 4rem) / 1.04 var(--display); letter-spacing: -0.035em; margin: 0 0 16px; }
+.vam-article-hero .lede { max-width: 62ch; margin: 0 0 16px; font-size: 1.08rem; line-height: 1.6; }
+.vam-byline { margin: 0; font-size: 0.9rem; opacity: 0.82; }
+.vam-hero-media { min-width: 0; }
+.vam-hero-media img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 46px #0002; }
+.vam-article-layout { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 32px; align-items: start; }
+.vam-article-body { min-width: 0; max-width: none; font-size: 17px; line-height: 1.72; }
+.vam-article-body h2 { font: 600 1.9rem/1.15 var(--display); letter-spacing: -0.02em; margin: 1.8em 0 0.65em; scroll-margin-top: 104px; }
+.vam-article-body h3 { font: 600 1.24rem/1.25 var(--display); margin: 1.45em 0 0.55em; scroll-margin-top: 104px; }
+.vam-article-body p { margin: 0 0 1.12em; }
+.vam-article-body ul { margin: 0 0 1.2em; padding-left: 1.35em; }
+.vam-article-body li { margin-bottom: 0.42em; }
+.vam-article-body a:not(.owner-sheet-banner-button) { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.vam-article-body a.owner-sheet-banner-button { color: #101a33; text-decoration: none; }
+.vam-banner { margin: 30px 0 34px; }
+.vam-banner .article-banner-panel { display: flex; align-items: center; justify-content: space-between; gap: 22px; padding: 24px 26px; border-radius: 18px; background: #101a33; color: #fff; }
+.vam-banner .owner-sheet-banner-copy { min-width: 0; }
+.vam-banner .owner-sheet-banner-eyebrow { margin: 0 0 6px; color: #ffd24a; font: 700 0.75rem/1.2 var(--tall); letter-spacing: 0.1em; text-transform: uppercase; }
+.vam-banner .owner-sheet-banner-title { margin: 0; color: #fff; font: 650 1.35rem/1.25 var(--display); }
+.owner-sheet-banner-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; width: auto; padding: 12px 20px; border: 0; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; font: 700 0.95rem/1.2 var(--body); text-align: center; }
+.owner-sheet-banner-button:hover, .owner-sheet-banner-button:focus-visible { background: #173ba0; }
+.vam-banner .owner-sheet-banner-button { flex: 0 0 auto; background: #ffd24a; color: #101a33; }
+.vam-banner .owner-sheet-banner-button:hover, .vam-banner .owner-sheet-banner-button:focus-visible { background: #ffdf7a; color: #101a33; }
+.vam-article-sidebar { position: sticky; top: 94px; align-self: stretch; box-sizing: border-box; height: calc(100dvh - 110px); max-height: calc(100dvh - 110px); overflow-y: auto; overscroll-behavior: contain; padding: 0 4px 12px 0; }
+.vam-sidebar-cta { padding: 18px; margin-bottom: 18px; border-radius: 16px; background: #101a33; color: #fff; }
+.vam-sidebar-cta p { margin: 0 0 8px; font-size: 0.9rem; line-height: 1.45; }
+.vam-sidebar-cta .vam-sidebar-kicker { margin: 0 0 6px; color: #ffd24a; font: 650 1.05rem/1.25 var(--display); }
+.vam-sidebar-cta .vam-sidebar-button { width: 100%; background: #ffd24a; color: #101a33; }
+.vam-toc { border: 2px solid color-mix(in srgb, var(--ink) 22%, transparent); background: var(--bg); box-shadow: none; border-radius: 14px; padding: 14px 16px; }
+.vam-toc .eyebrow { margin: 0 0 10px; font: 700 0.78rem/1.2 var(--tall); letter-spacing: 0.08em; text-transform: uppercase; }
+.vam-toc ol { margin: 0; padding: 0; list-style: none; }
+.vam-toc li { margin: 0; }
+.vam-toc li + li { border-top: 0; }
+.vam-toc a { display: block; padding: 5px 0; color: var(--ink); text-decoration: none; font: 600 0.9rem/1.45 var(--body); }
+.vam-toc a:hover, .vam-toc a:focus-visible { color: var(--accent); }
+.vam-toc .vam-toc-sub a { padding-left: 12px; font-weight: 500; }
+.vam-mobile-toc { display: none; }
+@media (max-width: 1023px) {
+  .vam-article-hero { grid-template-columns: 1fr; gap: 20px; }
+  .vam-article-layout { grid-template-columns: 1fr; gap: 28px; }
+  .vam-article-sidebar { position: static; height: auto; max-height: none; overflow: visible; padding: 0; }
+  .vam-sidebar-cta { display: none; }
+  .vam-mobile-toc { display: block; position: sticky; top: 84px; z-index: 25; margin: 0 0 22px; border: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); border-radius: 12px; background: var(--bg); }
+  .vam-mobile-toc summary { cursor: pointer; padding: 13px 16px; font: 700 0.95rem/1.2 var(--body); }
+  .vam-mobile-toc nav { padding: 0 16px 14px; max-height: 55dvh; overflow-y: auto; }
+  .vam-mobile-toc ol { margin: 0; padding-left: 1.1em; }
+  .vam-mobile-toc li { margin: 0 0 6px; font-size: 0.92rem; line-height: 1.4; }
+  .vam-mobile-toc a { text-decoration: none; }
+  .vam-banner .article-banner-panel { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 900px) {
+  .vam-article-sidebar .vam-toc { display: none; }
+}
+@media (max-width: 640px) {
+  .vam-article-page .section { padding-left: 0; padding-right: 0; }
+  .vam-article-hero h1 { font-size: 2.2rem; }
+  .owner-sheet-banner-button { width: 100%; }
+}

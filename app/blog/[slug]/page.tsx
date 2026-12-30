@@ -35,11 +35,14 @@ import { november20Blog, november20Date } from "@/lib/november20-blog";
 import { november09Blog, november09Date } from "@/lib/november09-blog";
 import { november02Blog, november02Date } from "@/lib/november02-blog";
 import TocSync from "@/components/TocSync";
+import { december29Blog } from "@/lib/december29-blog";
+import December29Article from "@/components/December29Article";
 
 const octoberBlog = [...october13Blog, ...october12Blog];
 
 export function generateStaticParams() {
   return [
+    ...december29Blog.map((x) => ({ slug: x.slug })),
     ...november03Blog.map((x) => ({ slug: x.slug })),
     ...november05Blog.map((x) => ({ slug: x.slug })),
     ...november06Blog.map((x) => ({ slug: x.slug })),
@@ -75,6 +78,25 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const dec29 = december29Blog.find((x) => x.slug === slug);
+  if (dec29)
+    return {
+      title: dec29.seoTitle,
+      description: dec29.description,
+      alternates: { canonical: "/blog/" + slug },
+      openGraph: {
+        type: "article",
+        title: dec29.title,
+        description: dec29.description,
+        images: [dec29.thumbnail],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: dec29.title,
+        description: dec29.description,
+        images: [dec29.thumbnail],
+      },
+    };
   const fresh = [...november24Blog, ...november23Blog, ...november22Blog, ...november21Blog, ...november20Blog, ...november19Blog, ...november18Blog, ...november17Blog, ...november16Blog, ...november12Blog, ...november11Blog, ...november10Blog, ...november09Blog, ...november08Blog, ...november07Blog, ...november06Blog, ...november05Blog, ...november03Blog, ...november02Blog, ...october27Blog, ...october26Blog, ...october25Blog, ...october22Blog, ...october16Blog, ...october15Blog, ...octoberBlog].find(
     (x) => x.slug === slug,
   );
@@ -112,6 +134,10 @@ export default async function Blog({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const dec29 = december29Blog.find((x) => x.slug === slug);
+  if (dec29) {
+    return <December29Article article={dec29} />;
+  }
   const current = [...november24Blog, ...november23Blog, ...november22Blog, ...november21Blog, ...november20Blog, ...november19Blog, ...november18Blog, ...november17Blog, ...november16Blog, ...november12Blog, ...november11Blog, ...november10Blog, ...november09Blog, ...november08Blog, ...november07Blog, ...november06Blog, ...november05Blog, ...november03Blog, ...november02Blog, ...october27Blog, ...october26Blog, ...october25Blog, ...october22Blog, ...october16Blog, ...october15Blog].find(
     (x) => x.slug === slug,
   );

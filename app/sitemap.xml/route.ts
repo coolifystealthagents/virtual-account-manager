@@ -6,6 +6,7 @@ import { october13Research } from "@/lib/october13-research";
 import { october15Blog } from "@/lib/october15-blog";
 import { october15Research } from "@/lib/october15-research";
 import { october16Blog } from "@/lib/october16-blog";
+import { december29Blog } from "@/lib/december29-blog";
 
 export async function GET() {
   const base = "https://" + site.domain;
@@ -21,6 +22,7 @@ export async function GET() {
     "/accessibility",
     ...site.services.map((x) => "/services/" + slug(x[0])),
     ...site.blog.map((x) => "/blog/" + x[0]),
+    ...december29Blog.map((x) => "/blog/" + x.slug),
     ...site.research.map((x) => "/research/" + x.slug),
     ...october12Blog.map((x) => "/blog/" + x.slug),
     ...october12Research.map((x) => "/research/" + x.slug),

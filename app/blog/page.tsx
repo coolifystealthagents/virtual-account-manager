@@ -32,12 +32,14 @@ import { november21Blog, november21Date } from "@/lib/november21-blog";
 import { november20Blog, november20Date } from "@/lib/november20-blog";
 import { november09Blog, november09Date } from "@/lib/november09-blog";
 import { november02Blog, november02Date } from "@/lib/november02-blog";
+import { december29Blog, december29Date } from "@/lib/december29-blog";
 export const metadata = {
   title: "Blogs and practical insights",
   description: "Practical articles for " + site.audience + ".",
   alternates: { canonical: "/blog" },
 };
-const articles = [...november24Blog.map((x) => ({...x, published: november24Date, label: "November 24, 2026"})),
+const articles = [...december29Blog.map((x) => ({...x, published: december29Date, label: "December 29, 2026"})),
+  ...november24Blog.map((x) => ({...x, published: november24Date, label: "November 24, 2026"})),
   ...november23Blog.map((x) => ({...x, published: november23Date, label: "November 23, 2026"})),
   ...november22Blog.map((x) => ({...x, published: november22Date, label: "November 22, 2026"})),
   ...november21Blog.map((x) => ({...x, published: november21Date, label: "November 21, 2026"})),
